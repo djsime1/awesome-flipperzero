@@ -363,6 +363,7 @@
 - [`SUB Plotters / comparers` Python package to plot and compare multiple .sub files.](https://github.com/ShotokanZH/flipper_sub_plotters_comparers)
 - [`U2F SSH Keys` U2F ECDSA SSH Key Generation using Flipper Zero.](https://gist.github.com/BlackPropaganda/44c40f7855a90e289a9477b654e54eb1)
 - [`Pagger` Sub-GHz generators for restaurants/kiosks paging systems.](https://meoker.github.io/pagger/)
+- [`FlipperKit` Desktop CLI to index, search, back up and report on your Flipper Zero captures, with a local SQLite index and HTML, Markdown and JSON reports.](https://github.com/juandresrodca/FlipperKit)
 
 ## Notes & References
 
