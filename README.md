@@ -329,6 +329,7 @@
 - [`Flipper Maker` Generate Flipper Zero files on the fly.](https://flippermaker.github.io/)
 - [`Flipper File Toolbox` Scripts for generating Flipper data files.](https://github.com/evilpete/flipper_toolbox)
 - [`Flipper Zero Syntax Highlighting` VSCode extension that will add syntax highlighting for Flipper Zero files.](https://marketplace.visualstudio.com/items?itemName=nortakales.flipper-zero-syntax-highlighting)
+- [`PulseIR` Browser-based .ir signal viewer, auto-cleaner, and converter (Pronto Hex, ESPHome YAML, Arduino C++, BroadLink).](https://github.com/intramov/pulseir)
 
 ### *Converters*
 
