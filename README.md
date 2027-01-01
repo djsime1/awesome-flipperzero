@@ -363,6 +363,7 @@
 - [`SUB Plotters / comparers` Python package to plot and compare multiple .sub files.](https://github.com/ShotokanZH/flipper_sub_plotters_comparers)
 - [`U2F SSH Keys` U2F ECDSA SSH Key Generation using Flipper Zero.](https://gist.github.com/BlackPropaganda/44c40f7855a90e289a9477b654e54eb1)
 - [`Pagger` Sub-GHz generators for restaurants/kiosks paging systems.](https://meoker.github.io/pagger/)
+- [`DEAPH-Flipper` Android Flipper Zero-style interface compiling native mJS/IR/LFRFID codecs with .sub waveform viewer, NFC NDEF writer, and .tgz/.zip resource importer.](https://github.com/OmenP007/DEAPH-Flipper)
 
 ## Notes & References
 
